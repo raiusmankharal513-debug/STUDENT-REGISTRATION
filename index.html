@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Course Registration System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Student Course Registration System</h1>
+
+    <div class="form-box">
+        <input type="text" id="name" placeholder="Student Name">
+
+        <input type="text" id="roll" placeholder="Roll Number">
+
+        <select id="department">
+            <option value="">Select Department</option>
+            <option value="Computer Science">Computer Science</option>
+            <option value="Information Technology">Information Technology</option>
+            <option value="Software Engineering">Software Engineering</option>
+        </select>
+
+        <select id="course">
+            <option value="">Select Course</option>
+            <option value="Web Development">Web Development</option>
+            <option value="Database Systems">Database Systems</option>
+            <option value="Data Structures">Data Structures</option>
+            <option value="Computer Networks">Computer Networks</option>
+        </select>
+
+        <button onclick="registerCourse()">Register Course</button>
+
+        <p id="error"></p>
+    </div>
+
+    <h3>Total Registered Students:
+        <span id="totalStudents">0</span>
+    </h3>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Sr.#</th>
+                <th>Student Name</th>
+                <th>Roll Number</th>
+                <th>Department</th>
+                <th>Selected Course</th>
+            </tr>
+        </thead>
+        <tbody id="studentTable"></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
